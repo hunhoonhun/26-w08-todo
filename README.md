@@ -22,7 +22,9 @@ Bootstrap과 Tailwind CSS로 같은 요구사항을 구현해 비교하는 개�
 
 ## 실행 방법
 
-`index.html`을 브라우저에서 열면 Tailwind 버전이 실행되고, `compare.html`에서 두 버전을 비교할 수 있습니다. GitHub Pages 배포는 아직 하지 않았습니다.
+`index.html`을 브라우저에서 열면 Tailwind 버전이 실행되고, `compare.html`에서 두 버전을 비교할 수 있습니다.
+
+- GitHub Pages: https://hunhoonhun.github.io/26-w08-todo/
 
 ## 커스터마이징한 부분
 
