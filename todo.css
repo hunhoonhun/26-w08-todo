@@ -1,0 +1,35 @@
+:root { font-family: Inter, Pretendard, "Noto Sans KR", sans-serif; font-synthesis: none; }
+body { min-width: 320px; min-height: 100vh; }
+.todo-shell { max-width: 790px; }
+.eyebrow { color: #087c68; font-size: .73rem; font-weight: 850; letter-spacing: .14em; }
+.back-link { color: #087c68; font-size: .9rem; font-weight: 700; text-decoration: none; }
+.back-link:hover, footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.progress-native { height: 12px; accent-color: #138a72; }
+.progress-native::-webkit-progress-bar { overflow: hidden; border-radius: 99px; background: #e8eef2; }
+.progress-native::-webkit-progress-value { border-radius: 99px; background: #138a72; }
+.progress-native::-moz-progress-bar { border-radius: 99px; background: #138a72; }
+.todo-item { display: flex; align-items: center; gap: 12px; padding: 14px 4px; }
+.todo-item label { min-width: 0; flex: 1; overflow-wrap: anywhere; }
+.todo-item input[type="checkbox"] { width: 18px; height: 18px; accent-color: #138a72; }
+.todo-item.is-done label { color: #798797; text-decoration: line-through; }
+.delete-task { border: 1px solid #e3b4b1; border-radius: 7px; background: transparent; color: #a33b35; padding: 5px 9px; font: inherit; font-size: .8rem; }
+.delete-task:hover { background: #fff0ef; }
+.variant-badge { border: 1px solid #bce7da; border-radius: 999px; background: #e7f8f2; color: #086c5a; padding: 7px 12px; font-size: .8rem; font-weight: 750; }
+.filter-group { display: flex; gap: 5px; }
+.filter-button { border: 1px solid #d2dde5; border-radius: 7px; background: #fff; color: #4a5b6d; padding: 7px 11px; font: inherit; font-size: .84rem; }
+.filter-button[aria-pressed="true"] { border-color: #138a72; background: #e7f8f2; color: #086c5a; font-weight: 750; }
+.status-banner, .recovery-banner { margin: 12px 0; border-radius: 8px; padding: 10px 12px; background: #e9f4ff; color: #254c6b; font-size: .9rem; }
+.recovery-banner { background: #fff5df; color: #775514; }
+.recovery-banner p { margin: 0 0 10px; }
+.recovery-banner button { border: 1px solid #b98519; border-radius: 6px; background: #fff; color: #674606; padding: 7px 10px; font: inherit; font-size: .85rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.tailwind-version { color: #172a3d; font-family: Inter, Pretendard, "Noto Sans KR", sans-serif; line-height: 1.55; }
+.tailwind-version .progress-native { height: 11px; }
+.tailwind-version .todo-item { padding: 14px 0; }
+.tailwind-version .delete-task { border-color: transparent; color: #b42318; font-weight: 700; }
+.tailwind-version .delete-task:hover { background: #fff1f0; }
+.tailwind-version .filter-group { display: flex; gap: 5px; }
+.tailwind-version .filter-button { border-color: transparent; background: transparent; color: #475569; }
+.tailwind-version .filter-button[aria-pressed="true"] { border-color: #99f6e4; background: #f0fdfa; color: #0f766e; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #f0ad4e; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
